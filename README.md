@@ -7,7 +7,7 @@ An AI-powered hospital OPD management assistant designed to support patient regi
 ---
 
 ## 1. Project Title
-**SmartOPD AI:** [Insert Full Official Project Title as per University/Institution Submission]
+**SmartOPD AI:** SMART OPD AI
 
 ---
 
@@ -15,12 +15,12 @@ An AI-powered hospital OPD management assistant designed to support patient regi
 
 | Attribute | Details |
 | :--- | :--- |
-| **Student Name** | `[INSERT STUDENT FULL NAME]` |
-| **Programme** | `[INSERT DEGREE / PROGRAMME, e.g., B.Tech / M.Sc. / MBA in Healthcare Analytics]` |
-| **Roll Number** | `[INSERT UNIVERSITY ROLL NUMBER]` |
-| **Institution** | `[INSERT DEPARTMENT & INSTITUTION / UNIVERSITY NAME]` |
-| **Academic Year / Semester** | `[INSERT YEAR / SEMESTER, e.g., 2025–2026 / Semester VIII]` |
-| **Project Guide / Supervisor** | `[INSERT FACULTY SUPERVISOR NAME & DESIGNATION]` |
+| **Student Name** | ANGAN SARMAH |
+| **Programme** | MBA HEALTHCARE MANAGEMENT |
+| **Roll Number** | 2620983011 |
+| **Institution** | CHITKARA UNIVERSITY |
+| **Academic Year / Semester** | 2026-2028, SEMESTER 1 |
+| **Project Guide / Supervisor** | LAVANYA MA'AM |
 
 ---
 
